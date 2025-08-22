@@ -1,11 +1,10 @@
 import React from 'react'
-import { RiReactjsLine } from 'react-icons/ri'
-import { TbBrandNextjs } from 'react-icons/tb'
-import { SiMongodb } from 'react-icons/si'
-import { RiJavascriptLine } from 'react-icons/ri'
-import { FaNodeJs } from 'react-icons/fa'
-import { DiHtml5 } from 'react-icons/di'
-import { DiCss3Full} from 'react-icons/di'
+import { FaPython } from "react-icons/fa";
+import { SiNumpy } from "react-icons/si";
+import { SiPandas } from "react-icons/si";
+import { SiTensorflow } from "react-icons/si";
+import { SiPytorch } from "react-icons/si";
+import { GrMysql } from "react-icons/gr";
 import { motion } from 'motion/react'
 
 
@@ -38,39 +37,35 @@ const Technologies = () => {
                 initial="initial"
                 animate="animate"
                 className='rounded-2xl border-4 border-neutral-800 p-4 '>
-                    <RiReactjsLine className='text-7xl text-cyan-400 ' />
+                    <FaPython  className='text-7xl text-green-500' />
                 </motion.div>
                 <motion.div  variants={iconVariants(3)}
                 initial="initial"
                 animate="animate" className='rounded-2xl border-4 border-neutral-800 p-4 '>
-                    <TbBrandNextjs className='text-7xl ' />
+                    <SiNumpy className='text-7xl text-cyan-400  ' />
                 </motion.div>
                 <motion.div  variants={iconVariants(5)}
                 initial="initial"
                 animate="animate"
                  className='rounded-2xl border-4 border-neutral-800 p-4 '>
-                    < SiMongodb className='text-7xl text-green-500 ' />
+                    < SiPandas className='text-7xl text-blue-700 ' />
                 </motion.div>
                 <motion.div  variants={iconVariants(2)}
                 initial="initial"
                 animate="animate" className='rounded-2xl border-4 border-neutral-800 p-4 '>
-                    <RiJavascriptLine className='text-7xl text-yellow-400 ' />
+                    <SiTensorflow className='text-7xl text-orange-400 ' />
                 </motion.div>
                 <motion.div  variants={iconVariants(5.5)}
                 initial="initial"
                 animate="animate" className='rounded-2xl border-4 border-neutral-800 p-4 '>
-                    <FaNodeJs className='text-7xl text-green-500 ' />
+                    <SiPytorch className='text-7xl text-red-500' />
                 </motion.div>
                 <motion.div  variants={iconVariants(1.7)}
                 initial="initial"
                 animate="animate" className='rounded-2xl border-4 border-neutral-800 p-4 '>
-                    <DiHtml5 className='text-7xl text-red-500 ' />
+                    <GrMysql  className='text-7xl text-blue-400' />
                 </motion.div>
-                <motion.div  variants={iconVariants(3)}
-                initial="initial"
-                animate="animate" className='rounded-2xl border-4 border-neutral-800 p-4 '>
-                    <DiCss3Full className='text-7xl text-sky-500 ' />
-                </motion.div>
+           
 
 
             </motion.div>

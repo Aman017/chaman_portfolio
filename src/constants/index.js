@@ -3,9 +3,13 @@ import project2 from "../assets/projects/project-2.png";
 import project3 from "../assets/projects/project-3.png";
 import project4 from "../assets/projects/project-4.png";
 
-export const HERO_CONTENT = `I’m a passionate full stack developer who loves building web applications that are easy to use and look great. I enjoy working with front-end technologies like React.js and Next.js, and back-end tools like Node.js and MongoDB. As a fresher, I’m eager to learn, grow my skills, and create projects that provide a smooth and enjoyable experience for users.`;
+export const HERO_CONTENT = `Innovative and results-driven AI/ML Engineer with 2+ years of experience building scalable machine learning solutions 
+and generative AI applications. Proven track record in deploying LLM-powered systems, recommendation engines, and 
+intelligent automation tools that enhance decision-making and operational efficiency. Skilled in NLP, deep learning, and 
+data engineering, with hands-on expertise in Python, FastAPI, PyTorch, LangChain, and Hugging Face. Adept at 
+collaborating with cross-functional teams to drive impactful AI innovations from concept to deployment`;
 
-export const ABOUT_TEXT = `I’m a dedicated and enthusiastic full stack developer with a love for building efficient and user-friendly web applications. I enjoy working with technologies like React, Next.js, Node.js, and MongoDB. I started learning web development out of curiosity, and now I’m excited to keep learning, take on new challenges, and create projects that make a difference. I enjoy collaborating with others, solving problems, and exploring new tools and technologies.`;
+export const ABOUT_TEXT = `I specialize in NLP, deep learning, and data-driven automation, with hands-on expertise in Python, PyTorch, FastAPI, LangChain, and Hugging Face. I enjoy turning complex problems into actionable insights and delivering impactful AI solutions that enhance efficiency and decision-making.`;
 
 export const EXPERIENCES = [
   {
@@ -40,46 +44,45 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
   {
-    title: "Finance-Tracker",
+    title: "ERCA ",
     image: project1,
     description:
-      "A modern personal finance tracker built with React.js and Firebase. It lets users add, edit, and categorize income and expenses, visualize spending patterns with interactive charts, and manage budgets seamlessly in a responsive interface.",
-    technologies: ["HTML", "CSS", "React.js", "ReactDOM", "Firebase"],
-    link: "https://finance-tracker-mu-lemon.vercel.app/",
+      `Root Cause Analysis using Decision Tree to model to detect the root causes of KPI degradation in telecom 
+networks , achieved  98% accuracy helping in optimizing whole networks and saving 75% of time.`,
+    technologies: ["Machine Learning", "Python", "Decision Tree", "Deep Learning", "SqlDB"],
+
     
   },
   {
-  title: "Weather App",
+  title: " New Site Location Prediction Model",
   image: project2,
   description:
-    "A responsive weather application that provides real-time weather updates by city search. It displays temperature, humidity, and conditions with a clean and user-friendly interface.",
-  technologies: ["HTML", "CSS", "React.js", "API Integration"],
-  link: "https://weather-app-ten-xi-12.vercel.app/",
+    `Designed and developed a predictive model to identify optimal locations for new 
+telecom sites using machine learning and geospatial analysis, improved planning efficiency by automating site selection, 
+reducing manual effort by over 80%, Contributed to greater client trust and satisfaction by improving service availability 
+and data-driven site recommendations and helped to get multiple Scope achieved a 1.6% increase in company profit 
+through smarter investment decisions and targeted deployments.`,
+  technologies: ["Machine Learning", "Python", "Decision Tree", "Deep Learning", "Excel","Statistics","Linear Regression Modal"],
+
  
 },
 
 {
-  title: "PassOp+ Password Manager",
+  title: "Multiple Power Bi dashboard auto mail Generator",
   image: project3,
   description:
-    "A secure and efficient password manager web application that allows users to store, manage, and protect their credentials safely.",
-  technologies: ["HTML", "CSS","React", "Tailwind CSS", "Local Storage"],
-  link: "https://pass-op-plus.vercel.app/",
+     `Deployed Multiple Power Bi dashboard auto mail Generator using DaX and Power Bi generated a auto mail system 
+that’s helps Manager to Know Resource Utilization, Project Progress and Automation gain aspects.` ,
+  technologies: ["PowerBi", "Dax","Power Automate"],
+ 
   
 },
- {
-  title: "Hotel Landing Page",
-  image: project4,
-  description:
-    "A responsive hotel landing page designed to showcase hotel services, amenities, and booking options with a modern UI.",
-  technologies: ["Next.js", "React", "Tailwind CSS", "Shadcn UI"],
-  link: "https://hotle-page.vercel.app/",
-},
+ 
 
 ];
 
 export const CONTACT = {
   address: "FARIDABAD || HARYANA || 12004 ",
   
-  email: "amanmalik0135@gmail.com",
+  email: "kadyanchaman@gmail.com",
 };

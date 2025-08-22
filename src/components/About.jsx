@@ -26,8 +26,8 @@ const About = () => {
                         </div>
                     <div className="flex justify-center mt-6">
   <a 
-    href="/Aman_Malik_Frontend_Developer_2025.pdf" 
-    download="Aman_Malik_Frontend_Developer_2025.pdf"
+    href="/Chaman+Kadyan_2025_Latest.pdf" 
+    download="Chaman+Kadyan_2025_Latest.pdf"
     className="px-6 py-3 bg-gradient-to-r from-pink-400 via-purple-500 to-indigo-600 
                text-white font-semibold rounded-2xl shadow-lg 
                hover:scale-105 transition-transform duration-300"
